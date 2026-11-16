@@ -19,6 +19,7 @@
       - compdb-host
       - compdb-relocate
       - git-status-subgits
+      - pane-run
   tasks:
 
     # no work repo on this host: skip rather than abort the whole bootstrap run.
