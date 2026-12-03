@@ -86,6 +86,7 @@
           - gddrescue
           - testdisk
           - qemu-utils
+          - smartmontools
 
           - pandoc
           - poppler-utils
@@ -98,6 +99,14 @@
           - gnome-keyring
           - libpam-gnome-keyring
 
+          # filesystems
           - exfatprogs
+          # btrfs
+          - btrfs-progs
+          - btrfsmaintenance
+          - snapper
+          - duperemove
+          # flash
+          - f3
         update_cache: true
         install_recommends: false
